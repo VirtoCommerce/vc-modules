@@ -1,9 +1,9 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1076.16",
+  "PlatformVersion": "3.1076.21",
   "ThemeB2BVue": "https://github.com/VirtoCommerce/vc-frontend/releases/download/2.59.2/vc-frontend-2.59.2.zip",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1076.16",
+  "PlatformImageTag": "3.1076.21",
   "PlatformAssetUrl": "",
   "Sources": [
     {
@@ -148,7 +148,7 @@
         },
         {
           "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1018.2"
+          "Version": "3.1018.3"
         },
         {
           "Id": "VirtoCommerce.OpenTelemetry",
@@ -168,7 +168,7 @@
         },
         {
           "Id": "VirtoCommerce.Payment",
-          "Version": "3.1010.1"
+          "Version": "3.1010.2"
         },
         {
           "Id": "VirtoCommerce.Pricing",
@@ -176,7 +176,7 @@
         },
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1020.5"
+          "Version": "3.1020.7"
         },
         {
           "Id": "VirtoCommerce.PushMessages",
@@ -204,7 +204,7 @@
         },
         {
           "Id": "VirtoCommerce.Store",
-          "Version": "3.1009.2"
+          "Version": "3.1009.3"
         },
         {
           "Id": "VirtoCommerce.Subscription",
@@ -248,7 +248,7 @@
         },
         {
           "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1014.2"
+          "Version": "3.1014.3"
         },
         {
           "Id": "VirtoCommerce.XPickup",

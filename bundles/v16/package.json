@@ -148,7 +148,7 @@
         },
         {
           "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1018.2"
+          "Version": "3.1018.3"
         },
         {
           "Id": "VirtoCommerce.OpenTelemetry",
@@ -176,7 +176,7 @@
         },
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1020.5"
+          "Version": "3.1020.7"
         },
         {
           "Id": "VirtoCommerce.PushMessages",
@@ -204,7 +204,7 @@
         },
         {
           "Id": "VirtoCommerce.Store",
-          "Version": "3.1009.2"
+          "Version": "3.1009.3"
         },
         {
           "Id": "VirtoCommerce.Subscription",
@@ -248,7 +248,7 @@
         },
         {
           "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1014.2"
+          "Version": "3.1014.3"
         },
         {
           "Id": "VirtoCommerce.XPickup",

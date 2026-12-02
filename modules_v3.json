@@ -1240,10 +1240,10 @@
         "ReleaseNotes": null
       },
       {
-        "Version": "3.1023.0",
-        "VersionTag": "alpha.1470",
+        "Version": "3.1024.0",
+        "VersionTag": "alpha.1474",
         "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Orders_3.1023.0-alpha.1470.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Orders_3.1024.0-alpha.1474.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

@@ -1165,10 +1165,10 @@
     ],
     "Versions": [
       {
-        "Version": "3.1023.0",
+        "Version": "3.1024.0",
         "VersionTag": "",
         "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-order/releases/download/3.1023.0/VirtoCommerce.Orders_3.1023.0.zip",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-order/releases/download/3.1024.0/VirtoCommerce.Orders_3.1024.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -1240,10 +1240,10 @@
         "ReleaseNotes": null
       },
       {
-        "Version": "3.1023.0",
-        "VersionTag": "alpha.1470",
+        "Version": "3.1024.0",
+        "VersionTag": "alpha.1474",
         "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Orders_3.1023.0-alpha.1470.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Orders_3.1024.0-alpha.1474.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -2708,10 +2708,10 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1009.0",
+        "Version": "3.1010.0",
         "VersionTag": "",
         "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-quote/releases/download/3.1009.0/VirtoCommerce.Quote_3.1009.0.zip",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-quote/releases/download/3.1010.0/VirtoCommerce.Quote_3.1010.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -2793,10 +2793,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1009.0",
-        "VersionTag": "alpha.542",
+        "Version": "3.1010.0",
+        "VersionTag": "alpha.545",
         "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Quote_3.1009.0-alpha.542.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Quote_3.1010.0-alpha.545.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -8551,10 +8551,10 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1029.0",
+        "Version": "3.1031.0",
         "VersionTag": "",
         "PlatformVersion": "3.1097.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-sales-rep/releases/download/3.1029.0/VirtoCommerce.SalesRep_3.1029.0.zip",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-sales-rep/releases/download/3.1031.0/VirtoCommerce.SalesRep_3.1031.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -8646,10 +8646,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1029.0",
-        "VersionTag": "alpha.87",
+        "Version": "3.1031.0",
+        "VersionTag": "alpha.92",
         "PlatformVersion": "3.1097.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.SalesRep_3.1029.0-alpha.87.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.SalesRep_3.1031.0-alpha.92.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -9213,19 +9213,19 @@
     ],
     "Versions": [
       {
-        "Version": "3.1102.0",
+        "Version": "3.1103.0",
         "VersionTag": "",
         "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-admin-shell/releases/download/3.1102.0/VirtoCommerce.AdminShell_3.1102.0.zip",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-admin-shell/releases/download/3.1103.0/VirtoCommerce.AdminShell_3.1103.0.zip",
         "Incompatibilities": null,
         "Dependencies": [],
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1102.0",
-        "VersionTag": "alpha.64",
+        "Version": "3.1103.0",
+        "VersionTag": "alpha.67",
         "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AdminShell_3.1102.0-alpha.64.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AdminShell_3.1103.0-alpha.67.zip",
         "Incompatibilities": null,
         "Dependencies": [],
         "ReleaseNotes": "First version."
@@ -9333,19 +9333,19 @@
     ],
     "Versions": [
       {
-        "Version": "3.1100.0",
+        "Version": "3.1101.0",
         "VersionTag": "",
         "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-admin-angular-js/releases/download/3.1100.0/VirtoCommerce.AdminAngularJs_3.1100.0.zip",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-admin-angular-js/releases/download/3.1101.0/VirtoCommerce.AdminAngularJs_3.1101.0.zip",
         "Incompatibilities": null,
         "Dependencies": [],
         "ReleaseNotes": "First version. The AngularJS admin moved out of the platform into this module."
       },
       {
-        "Version": "3.1100.0",
-        "VersionTag": "alpha.25",
+        "Version": "3.1101.0",
+        "VersionTag": "alpha.28",
         "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AdminAngularJs_3.1100.0-alpha.25.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AdminAngularJs_3.1101.0-alpha.28.zip",
         "Incompatibilities": null,
         "Dependencies": [],
         "ReleaseNotes": "First version. The AngularJS admin moved out of the platform into this module."

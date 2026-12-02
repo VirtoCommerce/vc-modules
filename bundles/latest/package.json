@@ -1,11 +1,11 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1076.16",
+  "PlatformVersion": "3.1076.22",
   "ThemeB2BVue": "https://github.com/VirtoCommerce/vc-frontend/releases/download/2.59.2/vc-frontend-2.59.2.zip",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1076.16",
+  "PlatformImageTag": "3.1076.22",
   "PlatformAssetUrl": "",
-  "BundleVersion": "16.0.20",
+  "BundleVersion": "16.0.23",
   "Sources": [
     {
       "Name": "AzureBlob",
@@ -169,7 +169,7 @@
         },
         {
           "Id": "VirtoCommerce.Payment",
-          "Version": "3.1010.1"
+          "Version": "3.1010.2"
         },
         {
           "Id": "VirtoCommerce.Pricing",

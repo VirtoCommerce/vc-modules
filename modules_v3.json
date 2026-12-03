@@ -9151,10 +9151,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1007.0",
-        "VersionTag": "alpha.27",
+        "Version": "3.1008.0",
+        "VersionTag": "alpha.31",
         "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.MFA_3.1007.0-alpha.27.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.MFA_3.1008.0-alpha.31.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

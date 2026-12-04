@@ -8064,9 +8064,9 @@
       },
       {
         "Version": "3.1001.0",
-        "VersionTag": "alpha.56",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-ai/releases/download/3.1001.0-alpha.56/VirtoCommerce.AI_3.1001.0-alpha.56.zip",
+        "VersionTag": "alpha.57",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-ai/releases/download/3.1001.0-alpha.57/VirtoCommerce.AI_3.1001.0-alpha.57.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -8076,7 +8076,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           }
         ],

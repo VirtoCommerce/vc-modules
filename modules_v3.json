@@ -567,10 +567,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1035.0",
-        "VersionTag": "alpha.1040",
+        "Version": "3.1036.0",
+        "VersionTag": "alpha.1044",
         "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Customer_3.1035.0-alpha.1040.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Customer_3.1036.0-alpha.1044.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

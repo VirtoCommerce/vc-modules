@@ -1045,10 +1045,10 @@
         "ReleaseNotes": "Third version."
       },
       {
-        "Version": "3.1011.0",
-        "VersionTag": "alpha.962",
+        "Version": "3.1012.0",
+        "VersionTag": "alpha.967",
         "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Marketing_3.1011.0-alpha.962.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Marketing_3.1012.0-alpha.967.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

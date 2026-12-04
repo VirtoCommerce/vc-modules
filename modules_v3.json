@@ -9403,10 +9403,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1004.0",
-        "VersionTag": "alpha.16",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.MCP_3.1004.0-alpha.16.zip",
+        "Version": "3.1005.0",
+        "VersionTag": "alpha.22",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.MCP_3.1005.0-alpha.22.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -9416,7 +9416,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           }
         ],

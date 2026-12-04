@@ -2165,10 +2165,10 @@
         "ReleaseNotes": null
       },
       {
-        "Version": "3.1012.0",
-        "VersionTag": "alpha.316",
+        "Version": "3.1013.0",
+        "VersionTag": "alpha.321",
         "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.CustomerReviews_3.1012.0-alpha.316.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.CustomerReviews_3.1013.0-alpha.321.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

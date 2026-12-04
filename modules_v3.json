@@ -3290,10 +3290,10 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1007.0",
+        "Version": "3.1008.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-webhooks/releases/download/3.1007.0/VirtoCommerce.WebHooks_3.1007.0.zip",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-webhooks/releases/download/3.1008.0/VirtoCommerce.WebHooks_3.1008.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -3303,7 +3303,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           }
         ],

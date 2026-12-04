@@ -1464,10 +1464,10 @@
         "ReleaseNotes": null
       },
       {
-        "Version": "3.1011.0",
-        "VersionTag": "alpha.838",
+        "Version": "3.1012.0",
+        "VersionTag": "alpha.843",
         "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Pricing_3.1011.0-alpha.838.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Pricing_3.1012.0-alpha.843.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

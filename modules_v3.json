@@ -3352,10 +3352,10 @@
         "ReleaseNotes": ""
       },
       {
-        "Version": "3.1011.0",
-        "VersionTag": "alpha.213",
+        "Version": "3.1012.0",
+        "VersionTag": "alpha.221",
         "PlatformVersion": "3.1095.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.EventBus_3.1011.0-alpha.213.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.EventBus_3.1012.0-alpha.221.zip",
         "Incompatibilities": null,
         "Dependencies": [],
         "ReleaseNotes": ""

@@ -9037,10 +9037,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1001.0",
-        "VersionTag": "alpha.21",
+        "Version": "3.1002.0",
+        "VersionTag": "alpha.26",
         "PlatformVersion": "3.1097.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Punchout_3.1001.0-alpha.21.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Punchout_3.1002.0-alpha.26.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

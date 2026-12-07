@@ -1045,10 +1045,10 @@
         "ReleaseNotes": "Third version."
       },
       {
-        "Version": "3.1012.0",
-        "VersionTag": "alpha.967",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Marketing_3.1012.0-alpha.967.zip",
+        "Version": "3.1013.0",
+        "VersionTag": "alpha.969",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Marketing_3.1013.0-alpha.969.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -1058,7 +1058,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           },
           {

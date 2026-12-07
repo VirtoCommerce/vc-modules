@@ -7532,10 +7532,10 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1013.0",
+        "Version": "3.1014.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-loyalty/releases/download/3.1013.0/VirtoCommerce.Loyalty_3.1013.0.zip",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-loyalty/releases/download/3.1014.0/VirtoCommerce.Loyalty_3.1014.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -7545,7 +7545,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           },
           {

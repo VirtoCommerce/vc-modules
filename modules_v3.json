@@ -567,10 +567,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1036.0",
-        "VersionTag": "alpha.1044",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Customer_3.1036.0-alpha.1044.zip",
+        "Version": "3.1037.0",
+        "VersionTag": "alpha.1046",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Customer_3.1037.0-alpha.1046.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -580,7 +580,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           },
           {

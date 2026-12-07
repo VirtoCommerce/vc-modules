@@ -4508,10 +4508,10 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1010.0",
+        "Version": "3.1011.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-contract/releases/download/3.1010.0/VirtoCommerce.Contracts_3.1010.0.zip",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-contract/releases/download/3.1011.0/VirtoCommerce.Contracts_3.1011.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -4521,7 +4521,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           },
           {

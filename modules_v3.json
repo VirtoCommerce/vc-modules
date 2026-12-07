@@ -2504,10 +2504,10 @@
         "ReleaseNotes": "Initial implementation of module features."
       },
       {
-        "Version": "3.1010.0",
-        "VersionTag": "alpha.429",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.CatalogPublishing_3.1010.0-alpha.429.zip",
+        "Version": "3.1011.0",
+        "VersionTag": "alpha.434",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.CatalogPublishing_3.1011.0-alpha.434.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -2517,7 +2517,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           },
           {

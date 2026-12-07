@@ -277,10 +277,10 @@
     ],
     "Versions": [
       {
-        "Version": "3.1056.0",
+        "Version": "3.1057.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-catalog/releases/download/3.1056.0/VirtoCommerce.Catalog_3.1056.0.zip",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-catalog/releases/download/3.1057.0/VirtoCommerce.Catalog_3.1057.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -290,7 +290,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           },
           {

@@ -1151,6 +1151,31 @@
           }
         ],
         "ReleaseNotes": ""
+      },
+      {
+        "Version": "3.1025.0",
+        "VersionTag": "alpha.525",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Notifications_3.1025.0-alpha.525.zip",
+        "Incompatibilities": null,
+        "Dependencies": [
+          {
+            "Id": "VirtoCommerce.AdminAngularJs",
+            "Version": "3.1098.0",
+            "Optional": true
+          },
+          {
+            "Id": "VirtoCommerce.AdminShell",
+            "Version": "3.1104.0",
+            "Optional": true
+          },
+          {
+            "Id": "VirtoCommerce.Assets",
+            "Version": "3.1010.0",
+            "Optional": false
+          }
+        ],
+        "ReleaseNotes": ""
       }
     ]
   },

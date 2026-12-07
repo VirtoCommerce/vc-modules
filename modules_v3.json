@@ -783,10 +783,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1011.0",
-        "VersionTag": "alpha.440",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.ImageTools_3.1011.0-alpha.440.zip",
+        "Version": "3.1012.0",
+        "VersionTag": "alpha.442",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.ImageTools_3.1012.0-alpha.442.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -796,7 +796,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           },
           {

@@ -1857,10 +1857,10 @@
         "ReleaseNotes": ""
       },
       {
-        "Version": "3.1017.0",
-        "VersionTag": "alpha.828",
+        "Version": "3.1018.0",
+        "VersionTag": "alpha.831",
         "PlatformVersion": "3.1109.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Store_3.1017.0-alpha.828.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Store_3.1018.0-alpha.831.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -1870,7 +1870,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           },
           {

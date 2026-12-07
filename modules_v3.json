@@ -1377,10 +1377,10 @@
         "ReleaseNotes": ""
       },
       {
-        "Version": "3.1015.0",
-        "VersionTag": "alpha.324",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Payment_3.1015.0-alpha.324.zip",
+        "Version": "3.1016.0",
+        "VersionTag": "alpha.328",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Payment_3.1016.0-alpha.328.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -1390,7 +1390,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           },
           {

@@ -5257,9 +5257,9 @@
       },
       {
         "Version": "3.1008.0",
-        "VersionTag": "alpha.81",
-        "PlatformVersion": "3.1101.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AuditLog_3.1008.0-alpha.81.zip",
+        "VersionTag": "alpha.82",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AuditLog_3.1008.0-alpha.82.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -5269,7 +5269,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1101.0",
+            "Version": "3.1104.0",
             "Optional": true
           },
           {

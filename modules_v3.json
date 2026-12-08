@@ -21,15 +21,15 @@
     ],
     "Versions": [
       {
-        "Version": "3.1015.0",
+        "Version": "3.1016.0",
         "VersionTag": "",
         "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-core/releases/download/3.1015.0/VirtoCommerce.Core_3.1015.0.zip",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-core/releases/download/3.1016.0/VirtoCommerce.Core_3.1016.0.zip",
         "Incompatibilities": [],
         "Dependencies": [
           {
             "Id": "VirtoCommerce.AdminAngularJs",
-            "Version": "3.1098.0",
+            "Version": "3.1101.0",
             "Optional": true
           },
           {

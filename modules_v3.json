@@ -4347,15 +4347,15 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1006.0",
-        "VersionTag": "alpha.148",
+        "Version": "3.1007.0",
+        "VersionTag": "alpha.150",
         "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.NativePaymentMethods_3.1006.0-alpha.148.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.NativePaymentMethods_3.1007.0-alpha.150.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
             "Id": "VirtoCommerce.AdminAngularJs",
-            "Version": "3.1098.0",
+            "Version": "3.1101.0",
             "Optional": true
           },
           {

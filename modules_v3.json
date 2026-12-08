@@ -9368,10 +9368,10 @@
     ],
     "Versions": [
       {
-        "Version": "3.1102.0",
+        "Version": "3.1103.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-admin-angular-js/releases/download/3.1102.0/VirtoCommerce.AdminAngularJs_3.1102.0.zip",
+        "PlatformVersion": "3.1111.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-admin-angular-js/releases/download/3.1103.0/VirtoCommerce.AdminAngularJs_3.1103.0.zip",
         "Incompatibilities": null,
         "Dependencies": [],
         "ReleaseNotes": "First version. The AngularJS admin moved out of the platform into this module."

@@ -5771,10 +5771,10 @@
     ],
     "Versions": [
       {
-        "Version": "3.1034.0",
+        "Version": "3.1035.0",
         "VersionTag": "",
         "PlatformVersion": "3.1097.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-x-api/releases/download/3.1034.0/VirtoCommerce.Xapi_3.1034.0.zip",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-x-api/releases/download/3.1035.0/VirtoCommerce.Xapi_3.1035.0.zip",
         "Incompatibilities": [
           {
             "Id": "VirtoCommerce.ExperienceApi",

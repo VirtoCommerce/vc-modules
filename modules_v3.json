@@ -1275,15 +1275,15 @@
         "ReleaseNotes": null
       },
       {
-        "Version": "3.1025.0",
-        "VersionTag": "alpha.1477",
+        "Version": "3.1026.0",
+        "VersionTag": "alpha.1479",
         "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Orders_3.1025.0-alpha.1477.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Orders_3.1026.0-alpha.1479.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
             "Id": "VirtoCommerce.AdminAngularJs",
-            "Version": "3.1098.0",
+            "Version": "3.1101.0",
             "Optional": true
           },
           {

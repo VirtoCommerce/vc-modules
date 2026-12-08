@@ -8928,10 +8928,10 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1003.0",
+        "Version": "3.1004.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1091.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-otp/releases/download/3.1003.0/VirtoCommerce.OTP_3.1003.0.zip",
+        "PlatformVersion": "3.1107.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-otp/releases/download/3.1004.0/VirtoCommerce.OTP_3.1004.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -8941,7 +8941,7 @@
           },
           {
             "Id": "VirtoCommerce.Notifications",
-            "Version": "3.1018.2",
+            "Version": "3.1024.0",
             "Optional": false
           },
           {

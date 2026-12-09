@@ -1509,10 +1509,10 @@
         "ReleaseNotes": null
       },
       {
-        "Version": "3.1013.0",
-        "VersionTag": "alpha.845",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Pricing_3.1013.0-alpha.845.zip",
+        "Version": "3.1014.0",
+        "VersionTag": "alpha.847",
+        "PlatformVersion": "3.1109.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Pricing_3.1014.0-alpha.847.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -1532,7 +1532,7 @@
           },
           {
             "Id": "VirtoCommerce.Catalog",
-            "Version": "3.1048.0",
+            "Version": "3.1058.0",
             "Optional": false
           },
           {
@@ -1548,6 +1548,11 @@
           {
             "Id": "VirtoCommerce.Search",
             "Version": "3.1010.0",
+            "Optional": false
+          },
+          {
+            "Id": "VirtoCommerce.Store",
+            "Version": "3.1020.0",
             "Optional": false
           }
         ],

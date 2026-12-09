@@ -840,10 +840,10 @@
     ],
     "Versions": [
       {
-        "Version": "3.1013.0",
+        "Version": "3.1014.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-inventory/releases/download/3.1013.0/VirtoCommerce.Inventory_3.1013.0.zip",
+        "PlatformVersion": "3.1109.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-inventory/releases/download/3.1014.0/VirtoCommerce.Inventory_3.1014.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -863,7 +863,7 @@
           },
           {
             "Id": "VirtoCommerce.Catalog",
-            "Version": "3.1048.0",
+            "Version": "3.1058.0",
             "Optional": false
           },
           {
@@ -872,8 +872,18 @@
             "Optional": false
           },
           {
+            "Id": "VirtoCommerce.MCP",
+            "Version": "3.1006.0",
+            "Optional": true
+          },
+          {
             "Id": "VirtoCommerce.Search",
             "Version": "3.1010.0",
+            "Optional": false
+          },
+          {
+            "Id": "VirtoCommerce.Store",
+            "Version": "3.1020.0",
             "Optional": false
           }
         ],

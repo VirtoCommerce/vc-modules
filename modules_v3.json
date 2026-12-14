@@ -9226,10 +9226,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1010.0",
-        "VersionTag": "alpha.36",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.MFA_3.1010.0-alpha.36.zip",
+        "Version": "3.1011.0",
+        "VersionTag": "alpha.38",
+        "PlatformVersion": "3.1112.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.MFA_3.1011.0-alpha.38.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

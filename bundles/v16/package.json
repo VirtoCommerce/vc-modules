@@ -1,9 +1,9 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1076.28",
+  "PlatformVersion": "3.1076.30",
   "ThemeB2BVue": "https://github.com/VirtoCommerce/vc-frontend/releases/download/2.59.2/vc-frontend-2.59.2.zip",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1076.28",
+  "PlatformImageTag": "3.1076.30",
   "PlatformAssetUrl": "",
   "Sources": [
     {
@@ -145,6 +145,10 @@
         {
           "Id": "VirtoCommerce.Marketing",
           "Version": "3.1009.1"
+        },
+        {
+          "Id": "VirtoCommerce.MFA",
+          "Version": "3.1000.5"
         },
         {
           "Id": "VirtoCommerce.Notifications",

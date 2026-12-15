@@ -8576,12 +8576,17 @@
     ],
     "Versions": [
       {
-        "Version": "3.1055.0",
+        "Version": "3.1056.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1097.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-background-jobs/releases/download/3.1055.0/VirtoCommerce.BackgroundJobs_3.1055.0.zip",
+        "PlatformVersion": "3.1114.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-background-jobs/releases/download/3.1056.0/VirtoCommerce.BackgroundJobs_3.1056.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
+          {
+            "Id": "VirtoCommerce.AdminShell",
+            "Version": "3.1103.0",
+            "Optional": true
+          },
           {
             "Id": "VirtoCommerce.ApplicationInsights",
             "Version": "3.1007.0",

@@ -8129,9 +8129,9 @@
       },
       {
         "Version": "3.1001.0",
-        "VersionTag": "alpha.57",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-ai/releases/download/3.1001.0-alpha.57/VirtoCommerce.AI_3.1001.0-alpha.57.zip",
+        "VersionTag": "alpha.58",
+        "PlatformVersion": "3.1076.22",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-ai/releases/download/3.1001.0-alpha.58/VirtoCommerce.AI_3.1001.0-alpha.58.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

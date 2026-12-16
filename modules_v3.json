@@ -9704,10 +9704,10 @@
         "ReleaseNotes": null
       },
       {
-        "Version": "3.1004.0",
-        "VersionTag": "alpha.32",
+        "Version": "3.1005.0",
+        "VersionTag": "alpha.34",
         "PlatformVersion": "3.1112.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.SiteBuilder_3.1004.0-alpha.32.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.SiteBuilder_3.1005.0-alpha.34.zip",
         "Incompatibilities": [
           {
             "Id": "VirtoCommerce.PageBuilderModule",

@@ -277,10 +277,10 @@
     ],
     "Versions": [
       {
-        "Version": "3.1058.0",
+        "Version": "3.1059.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1109.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-catalog/releases/download/3.1058.0/VirtoCommerce.Catalog_3.1058.0.zip",
+        "PlatformVersion": "3.1114.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-catalog/releases/download/3.1059.0/VirtoCommerce.Catalog_3.1059.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

@@ -3375,10 +3375,10 @@
         "ReleaseNotes": ""
       },
       {
-        "Version": "3.1008.0",
-        "VersionTag": "alpha.381",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.WebHooks_3.1008.0-alpha.381.zip",
+        "Version": "3.1009.0",
+        "VersionTag": "alpha.383",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.WebHooks_3.1009.0-alpha.383.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

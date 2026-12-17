@@ -6139,15 +6139,15 @@
     ],
     "Versions": [
       {
-        "Version": "3.1051.0",
+        "Version": "3.1052.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1097.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-x-cart/releases/download/3.1051.0/VirtoCommerce.XCart_3.1051.0.zip",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-x-cart/releases/download/3.1052.0/VirtoCommerce.XCart_3.1052.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
             "Id": "VirtoCommerce.Cart",
-            "Version": "3.1015.0",
+            "Version": "3.1020.0",
             "Optional": false
           },
           {
@@ -6187,7 +6187,7 @@
           },
           {
             "Id": "VirtoCommerce.Xapi",
-            "Version": "3.1031.0",
+            "Version": "3.1037.0",
             "Optional": false
           },
           {

@@ -9150,8 +9150,8 @@
   },
   {
     "Id": "VirtoCommerce.VirtoOZManagement",
-    "Title": "Virto Commerce Virto OZ Management",
-    "Description": "Virto Commerce Virto OZ Management",
+    "Title": "Virto OZ Management",
+    "Description": "Multi-tenant management system for VirtoOZ: agents, skills, knowledge bases, connectors, plugins and tasks",
     "Authors": [
       "Virto Commerce"
     ],
@@ -9168,11 +9168,23 @@
     "Versions": [
       {
         "Version": "3.1000.0",
-        "VersionTag": "alpha.59",
-        "PlatformVersion": "3.1076.13",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.VirtoOZManagement_3.1000.0-alpha.59.zip",
-        "Incompatibilities": null,
-        "Dependencies": [],
+        "VersionTag": "alpha.345",
+        "PlatformVersion": "3.1076.28",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.VirtoOZManagement_3.1000.0-alpha.345.zip",
+        "Incompatibilities": [
+          {
+            "Id": "VirtoCommerce.AI",
+            "Version": "3.0.0",
+            "Optional": false
+          }
+        ],
+        "Dependencies": [
+          {
+            "Id": "VirtoCommerce.AdminShell",
+            "Version": "3.1109.0-pr-29-1cc3",
+            "Optional": true
+          }
+        ],
         "ReleaseNotes": "First version."
       }
     ]

@@ -8128,12 +8128,23 @@
         "ReleaseNotes": "\n    First version.\n    Features:\n    - Aggregates AI tool and agent definitions from all modules\n    - Exposes /api/ai/manifest endpoint with ETag caching\n    - Supports YAML tool definitions from module ai/tools/ directories\n    - Supports Markdown agent definitions from module ai/agents/ directories\n    - Cache invalidation endpoint for dynamic updates\n  "
       },
       {
-        "Version": "3.1001.0",
-        "VersionTag": "alpha.58",
+        "Version": "3.1002.0",
+        "VersionTag": "alpha.213",
         "PlatformVersion": "3.1076.22",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-ai/releases/download/3.1001.0-alpha.58/VirtoCommerce.AI_3.1001.0-alpha.58.zip",
-        "Incompatibilities": null,
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AI_3.1002.0-alpha.213.zip",
+        "Incompatibilities": [
+          {
+            "Id": "VirtoCommerce.VirtoOZManagement",
+            "Version": "3.0.0",
+            "Optional": false
+          }
+        ],
         "Dependencies": [
+          {
+            "Id": "VirtoCommerce.BackgroundJobs",
+            "Version": "3.1052.0",
+            "Optional": false
+          },
           {
             "Id": "VirtoCommerce.AdminAngularJs",
             "Version": "3.1098.0",
@@ -8145,7 +8156,7 @@
             "Optional": true
           }
         ],
-        "ReleaseNotes": "\n    First version.\n    Features:\n    - Aggregates AI tool and agent definitions from all modules\n    - Exposes /api/ai/manifest endpoint with ETag caching\n    - Supports YAML tool definitions from module ai/tools/ directories\n    - Supports Markdown agent definitions from module ai/agents/ directories\n    - Cache invalidation endpoint for dynamic updates\n  "
+        "ReleaseNotes": "\n    First version.\n    Features:\n    - Aggregates AI tool and agent definitions from all modules\n    - Exposes /api/ai/manifest endpoint with ETag caching\n    - Supports YAML tool definitions from module ai/tools/ directories\n    - Supports Markdown agent definitions from module ai/agents/ directories\n    - Cache invalidation endpoint for dynamic updates\n    - Registers the platform with VirtoOZ from a subscription key (api/ai/registration, ai:register); native Hangfire re-sends pending requests\n    - Requires VirtoCommerce.BackgroundJobs; can't be installed beside VirtoCommerce.VirtoOZManagement\n    - VirtoCommerce:AI:VirtoOzUrl and VirtoOzManagementUrl default to production and are validated at platform start\n  "
       }
     ]
   },

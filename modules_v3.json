@@ -8128,10 +8128,10 @@
         "ReleaseNotes": "\n    First version.\n    Features:\n    - Aggregates AI tool and agent definitions from all modules\n    - Exposes /api/ai/manifest endpoint with ETag caching\n    - Supports YAML tool definitions from module ai/tools/ directories\n    - Supports Markdown agent definitions from module ai/agents/ directories\n    - Cache invalidation endpoint for dynamic updates\n  "
       },
       {
-        "Version": "3.1002.0",
-        "VersionTag": "alpha.214",
+        "Version": "3.1003.0",
+        "VersionTag": "alpha.215",
         "PlatformVersion": "3.1076.22",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AI_3.1002.0-alpha.214.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AI_3.1003.0-alpha.215.zip",
         "Incompatibilities": [
           {
             "Id": "VirtoCommerce.VirtoOZManagement",

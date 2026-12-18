@@ -8103,7 +8103,7 @@
   {
     "Id": "VirtoCommerce.AI",
     "Title": "VirtoCommerce AI",
-    "Description": "AI manifest aggregation module for VirtoCommerce Platform. Collects and exposes AI tool and agent definitions from all installed modules.",
+    "Description": "Registers the platform with VirtoOZ, the Virto Commerce AI assistant, and provides VirtoOZ the platform's AI manifest: the tools and agents that installed modules define. Also embeds the VirtoOZ chat in the admin.",
     "Authors": [
       "Maksim Zinchuk"
     ],
@@ -8129,9 +8129,9 @@
       },
       {
         "Version": "3.1002.0",
-        "VersionTag": "alpha.213",
+        "VersionTag": "alpha.214",
         "PlatformVersion": "3.1076.22",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AI_3.1002.0-alpha.213.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AI_3.1002.0-alpha.214.zip",
         "Incompatibilities": [
           {
             "Id": "VirtoCommerce.VirtoOZManagement",

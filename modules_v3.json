@@ -8105,7 +8105,10 @@
     "Title": "VirtoCommerce AI",
     "Description": "Registers the platform with VirtoOZ, the Virto Commerce AI assistant, and provides VirtoOZ the platform's AI manifest: the tools and agents that installed modules define. Also embeds the VirtoOZ chat in the admin.",
     "Authors": [
-      "Maksim Zinchuk"
+      "Aleksandr Vishniakov",
+      "Vladimir Buravlev",
+      "Maksim Zinchuk",
+      "Alexander Siniouguine"
     ],
     "Owners": [
       "VirtoCommerce"
@@ -8151,9 +8154,9 @@
       },
       {
         "Version": "3.1003.0",
-        "VersionTag": "alpha.215",
+        "VersionTag": "alpha.218",
         "PlatformVersion": "3.1076.22",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AI_3.1003.0-alpha.215.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AI_3.1003.0-alpha.218.zip",
         "Incompatibilities": [
           {
             "Id": "VirtoCommerce.VirtoOZManagement",

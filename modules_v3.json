@@ -6199,10 +6199,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1052.0",
-        "VersionTag": "alpha.325",
+        "Version": "3.1053.0",
+        "VersionTag": "alpha.328",
         "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.XCart_3.1052.0-alpha.325.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.XCart_3.1053.0-alpha.328.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -6247,7 +6247,7 @@
           },
           {
             "Id": "VirtoCommerce.Xapi",
-            "Version": "3.1037.0",
+            "Version": "3.1038.0",
             "Optional": false
           },
           {

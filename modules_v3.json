@@ -4094,10 +4094,10 @@
         "ReleaseNotes": ""
       },
       {
-        "Version": "3.1033.0",
-        "VersionTag": "alpha.420",
+        "Version": "3.1034.0",
+        "VersionTag": "alpha.422",
         "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.ProfileExperienceApiModule_3.1033.0-alpha.420.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.ProfileExperienceApiModule_3.1034.0-alpha.422.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -4127,7 +4127,7 @@
           },
           {
             "Id": "VirtoCommerce.Xapi",
-            "Version": "3.1031.0",
+            "Version": "3.1038.0",
             "Optional": false
           },
           {

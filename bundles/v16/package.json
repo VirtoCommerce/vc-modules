@@ -1,9 +1,9 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1076.28",
+  "PlatformVersion": "3.1076.31",
   "ThemeB2BVue": "https://github.com/VirtoCommerce/vc-frontend/releases/download/2.59.3/vc-frontend-2.59.3.zip",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1076.28",
+  "PlatformImageTag": "3.1076.31",
   "PlatformAssetUrl": "",
   "Sources": [
     {
@@ -24,7 +24,7 @@
         },
         {
           "Id": "VirtoCommerce.Assets",
-          "Version": "3.1010.1"
+          "Version": "3.1010.2"
         },
         {
           "Id": "VirtoCommerce.AuthorizeNetPayment",
@@ -204,7 +204,7 @@
         },
         {
           "Id": "VirtoCommerce.Store",
-          "Version": "3.1009.3"
+          "Version": "3.1009.4"
         },
         {
           "Id": "VirtoCommerce.Subscription",
@@ -232,7 +232,7 @@
         },
         {
           "Id": "VirtoCommerce.XCart",
-          "Version": "3.1039.2"
+          "Version": "3.1039.3"
         },
         {
           "Id": "VirtoCommerce.XCatalog",

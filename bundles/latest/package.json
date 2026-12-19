@@ -1,9 +1,9 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1076.28",
-  "ThemeB2BVue": "https://github.com/VirtoCommerce/vc-frontend/releases/download/2.59.2/vc-frontend-2.59.2.zip",
+  "PlatformVersion": "3.1076.31",
+  "ThemeB2BVue": "https://github.com/VirtoCommerce/vc-frontend/releases/download/2.59.3/vc-frontend-2.59.3.zip",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1076.28",
+  "PlatformImageTag": "3.1076.31",
   "PlatformAssetUrl": "",
   "BundleVersion": "16.0.32",
   "Sources": [
@@ -25,7 +25,7 @@
         },
         {
           "Id": "VirtoCommerce.Assets",
-          "Version": "3.1010.1"
+          "Version": "3.1010.2"
         },
         {
           "Id": "VirtoCommerce.AuthorizeNetPayment",
@@ -93,7 +93,7 @@
         },
         {
           "Id": "VirtoCommerce.Customer",
-          "Version": "3.1029.4"
+          "Version": "3.1029.5"
         },
         {
           "Id": "VirtoCommerce.CustomerReviews",
@@ -109,7 +109,7 @@
         },
         {
           "Id": "VirtoCommerce.Export",
-          "Version": "3.1005.1"
+          "Version": "3.1005.3"
         },
         {
           "Id": "VirtoCommerce.FileExperienceApi",
@@ -149,7 +149,7 @@
         },
         {
           "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1018.2"
+          "Version": "3.1018.5"
         },
         {
           "Id": "VirtoCommerce.OpenTelemetry",
@@ -205,7 +205,7 @@
         },
         {
           "Id": "VirtoCommerce.Store",
-          "Version": "3.1009.2"
+          "Version": "3.1009.4"
         },
         {
           "Id": "VirtoCommerce.Subscription",
@@ -221,7 +221,7 @@
         },
         {
           "Id": "VirtoCommerce.WebHooks",
-          "Version": "3.1005.1"
+          "Version": "3.1005.2"
         },
         {
           "Id": "VirtoCommerce.WhiteLabeling",
@@ -233,7 +233,7 @@
         },
         {
           "Id": "VirtoCommerce.XCart",
-          "Version": "3.1039.2"
+          "Version": "3.1039.3"
         },
         {
           "Id": "VirtoCommerce.XCatalog",
@@ -249,7 +249,7 @@
         },
         {
           "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1014.2"
+          "Version": "3.1014.3"
         },
         {
           "Id": "VirtoCommerce.XPickup",

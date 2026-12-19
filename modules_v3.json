@@ -5322,9 +5322,9 @@
       },
       {
         "Version": "3.1009.0",
-        "VersionTag": "alpha.84",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AuditLog_3.1009.0-alpha.84.zip",
+        "VersionTag": "alpha.85",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AuditLog_3.1009.0-alpha.85.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

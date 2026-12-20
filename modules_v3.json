@@ -9225,9 +9225,9 @@
       },
       {
         "Version": "3.1001.0",
-        "VersionTag": "alpha.353",
+        "VersionTag": "alpha.354",
         "PlatformVersion": "3.1076.28",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.VirtoOZManagement_3.1001.0-alpha.353.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.VirtoOZManagement_3.1001.0-alpha.354.zip",
         "Incompatibilities": [
           {
             "Id": "VirtoCommerce.AI",

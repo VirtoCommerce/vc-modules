@@ -200,7 +200,7 @@
         },
         {
           "Id": "VirtoCommerce.Tax",
-          "Version": "3.1000.1"
+          "Version": "3.1000.2"
         },
         {
           "Id": "VirtoCommerce.WebHooks",
@@ -228,7 +228,7 @@
         },
         {
           "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1000.1"
+          "Version": "3.1000.2"
         }
       ]
     }

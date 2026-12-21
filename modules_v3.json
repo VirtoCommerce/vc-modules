@@ -5321,10 +5321,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1009.0",
-        "VersionTag": "alpha.86",
+        "Version": "3.1010.0",
+        "VersionTag": "alpha.87",
         "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AuditLog_3.1009.0-alpha.86.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AuditLog_3.1010.0-alpha.87.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

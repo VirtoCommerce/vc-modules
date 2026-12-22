@@ -1,9 +1,9 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1076.31",
+  "PlatformVersion": "3.1076.33",
   "ThemeB2BVue": "https://github.com/VirtoCommerce/vc-frontend/releases/download/2.59.3/vc-frontend-2.59.3.zip",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1076.31",
+  "PlatformImageTag": "3.1076.33",
   "PlatformAssetUrl": "",
   "Sources": [
     {
@@ -32,7 +32,7 @@
         },
         {
           "Id": "VirtoCommerce.AvalaraTax",
-          "Version": "3.1005.1"
+          "Version": "3.1005.2"
         },
         {
           "Id": "VirtoCommerce.AzureAD",
@@ -80,7 +80,7 @@
         },
         {
           "Id": "VirtoCommerce.Content",
-          "Version": "3.1006.3"
+          "Version": "3.1006.4"
         },
         {
           "Id": "VirtoCommerce.Contracts",
@@ -92,7 +92,7 @@
         },
         {
           "Id": "VirtoCommerce.Customer",
-          "Version": "3.1029.6"
+          "Version": "3.1029.7"
         },
         {
           "Id": "VirtoCommerce.CustomerReviews",
@@ -108,7 +108,7 @@
         },
         {
           "Id": "VirtoCommerce.Export",
-          "Version": "3.1005.3"
+          "Version": "3.1005.4"
         },
         {
           "Id": "VirtoCommerce.FileExperienceApi",
@@ -148,7 +148,7 @@
         },
         {
           "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1018.5"
+          "Version": "3.1018.6"
         },
         {
           "Id": "VirtoCommerce.OpenTelemetry",
@@ -156,7 +156,7 @@
         },
         {
           "Id": "VirtoCommerce.Orders",
-          "Version": "3.1018.3"
+          "Version": "3.1018.4"
         },
         {
           "Id": "VirtoCommerce.Pages",
@@ -176,7 +176,7 @@
         },
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1020.8"
+          "Version": "3.1020.10"
         },
         {
           "Id": "VirtoCommerce.PushMessages",

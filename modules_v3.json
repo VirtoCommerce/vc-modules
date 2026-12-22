@@ -6337,9 +6337,9 @@
       },
       {
         "Version": "3.1022.0",
-        "VersionTag": "alpha.165",
-        "PlatformVersion": "3.1112.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.XOrder_3.1022.0-alpha.165.zip",
+        "VersionTag": "alpha.166",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.XOrder_3.1022.0-alpha.166.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -6354,12 +6354,17 @@
           },
           {
             "Id": "VirtoCommerce.Orders",
-            "Version": "3.1021.0",
+            "Version": "3.1029.0",
             "Optional": false
           },
           {
             "Id": "VirtoCommerce.Payment",
             "Version": "3.1010.0",
+            "Optional": false
+          },
+          {
+            "Id": "VirtoCommerce.Pricing",
+            "Version": "3.1008.0",
             "Optional": false
           },
           {

@@ -3791,10 +3791,10 @@
         "ReleaseNotes": ""
       },
       {
-        "Version": "3.1014.0",
-        "VersionTag": "alpha.233",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Assets_3.1014.0-alpha.233.zip",
+        "Version": "3.1015.0",
+        "VersionTag": "alpha.235",
+        "PlatformVersion": "3.1117.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Assets_3.1015.0-alpha.235.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

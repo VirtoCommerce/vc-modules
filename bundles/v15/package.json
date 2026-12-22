@@ -76,7 +76,7 @@
         },
         {
           "Id": "VirtoCommerce.Content",
-          "Version": "3.1003.2"
+          "Version": "3.1003.3"
         },
         {
           "Id": "VirtoCommerce.Contracts",
@@ -192,7 +192,7 @@
         },
         {
           "Id": "VirtoCommerce.Sitemaps",
-          "Version": "3.1003.0"
+          "Version": "3.1003.1"
         },
         {
           "Id": "VirtoCommerce.Store",

@@ -8637,10 +8637,10 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1031.0",
+        "Version": "3.1032.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1097.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-sales-rep/releases/download/3.1031.0/VirtoCommerce.SalesRep_3.1031.0.zip",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-sales-rep/releases/download/3.1032.0/VirtoCommerce.SalesRep_3.1032.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

@@ -8039,10 +8039,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1005.0",
-        "VersionTag": "alpha.38",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.EnvironmentsCompare_3.1005.0-alpha.38.zip",
+        "Version": "3.1006.0",
+        "VersionTag": "alpha.40",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.EnvironmentsCompare_3.1006.0-alpha.40.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -8052,7 +8052,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1104.0",
+            "Version": "3.1110.0",
             "Optional": true
           },
           {

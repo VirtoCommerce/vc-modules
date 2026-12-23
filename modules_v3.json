@@ -9804,5 +9804,34 @@
         "ReleaseNotes": null
       }
     ]
+  },
+  {
+    "Id": "VirtoCommerce.SolutionArchitectureMap",
+    "Title": "Virto Commerce Solution Architecture Map",
+    "Description": "Virto Commerce Solution Architecture Map",
+    "Authors": [
+      "Oleg Zhuk"
+    ],
+    "Owners": [
+      "Virto Commerce"
+    ],
+    "LicenseUrl": null,
+    "ProjectUrl": "https://github.com/Virto Commerce/vc-module-solution-architecture-map",
+    "IconUrl": "Modules/$(VirtoCommerce.SolutionArchitectureMap)/Content/logo.png",
+    "RequireLicenseAcceptance": false,
+    "Copyright": "Copyright © 2026 Virto Commerce. All rights reserved",
+    "Tags": "extension module",
+    "Groups": null,
+    "Versions": [
+      {
+        "Version": "3.1000.0",
+        "VersionTag": "alpha.14",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.SolutionArchitectureMap_3.1000.0-alpha.14.zip",
+        "Incompatibilities": null,
+        "Dependencies": [],
+        "ReleaseNotes": "First version."
+      }
+    ]
   }
 ]

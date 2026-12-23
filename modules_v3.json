@@ -7517,10 +7517,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1004.0",
-        "VersionTag": "alpha.28",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.ShopifyTaxonomy_3.1004.0-alpha.28.zip",
+        "Version": "3.1005.0",
+        "VersionTag": "alpha.30",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.ShopifyTaxonomy_3.1005.0-alpha.30.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -7530,7 +7530,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1104.0",
+            "Version": "3.1110.0",
             "Optional": true
           },
           {

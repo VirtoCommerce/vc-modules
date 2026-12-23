@@ -8597,15 +8597,15 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1056.0",
-        "VersionTag": "alpha.34",
-        "PlatformVersion": "3.1114.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.BackgroundJobs_3.1056.0-alpha.34.zip",
+        "Version": "3.1057.0",
+        "VersionTag": "alpha.36",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.BackgroundJobs_3.1057.0-alpha.36.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1103.0",
+            "Version": "3.1110.0",
             "Optional": true
           },
           {

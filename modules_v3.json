@@ -532,10 +532,10 @@
     ],
     "Versions": [
       {
-        "Version": "3.1041.0",
+        "Version": "3.1042.0",
         "VersionTag": "",
         "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-customer/releases/download/3.1041.0/VirtoCommerce.Customer_3.1041.0.zip",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-customer/releases/download/3.1042.0/VirtoCommerce.Customer_3.1042.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -545,52 +545,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1104.0",
-            "Optional": true
-          },
-          {
-            "Id": "VirtoCommerce.Core",
-            "Version": "3.1012.0",
-            "Optional": false
-          },
-          {
-            "Id": "VirtoCommerce.Notifications",
-            "Version": "3.1018.0",
-            "Optional": false
-          },
-          {
-            "Id": "VirtoCommerce.Search",
-            "Version": "3.1010.0",
-            "Optional": false
-          },
-          {
-            "Id": "VirtoCommerce.Seo",
-            "Version": "3.1005.0",
-            "Optional": false
-          },
-          {
-            "Id": "VirtoCommerce.Store",
-            "Version": "3.1013.0",
-            "Optional": false
-          }
-        ],
-        "ReleaseNotes": "First version."
-      },
-      {
-        "Version": "3.1041.0",
-        "VersionTag": "alpha.1054",
-        "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Customer_3.1041.0-alpha.1054.zip",
-        "Incompatibilities": null,
-        "Dependencies": [
-          {
-            "Id": "VirtoCommerce.AdminAngularJs",
-            "Version": "3.1100.0",
-            "Optional": true
-          },
-          {
-            "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1104.0",
+            "Version": "3.1110.0",
             "Optional": true
           },
           {

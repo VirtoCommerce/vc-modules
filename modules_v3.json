@@ -4963,10 +4963,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1003.0",
-        "VersionTag": "alpha.81",
-        "PlatformVersion": "3.1007.10",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Hotjar_3.1003.0-alpha.81.zip",
+        "Version": "3.1004.0",
+        "VersionTag": "alpha.89",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Hotjar_3.1004.0-alpha.89.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

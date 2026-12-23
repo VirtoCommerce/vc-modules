@@ -5709,10 +5709,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1006.0",
-        "VersionTag": "alpha.155",
-        "PlatformVersion": "3.1002.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.BuilderIO_3.1006.0-alpha.155.zip",
+        "Version": "3.1007.0",
+        "VersionTag": "alpha.163",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.BuilderIO_3.1007.0-alpha.163.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

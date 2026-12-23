@@ -4655,10 +4655,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1010.0",
-        "VersionTag": "alpha.230",
-        "PlatformVersion": "3.1097.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.TaskManagement_3.1010.0-alpha.230.zip",
+        "Version": "3.1011.0",
+        "VersionTag": "alpha.235",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.TaskManagement_3.1011.0-alpha.235.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

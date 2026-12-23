@@ -7286,10 +7286,10 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1008.0",
+        "Version": "3.1009.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1097.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-news/releases/download/3.1008.0/VirtoCommerce.News_3.1008.0.zip",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-news/releases/download/3.1009.0/VirtoCommerce.News_3.1009.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

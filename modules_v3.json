@@ -3464,10 +3464,10 @@
         "ReleaseNotes": null
       },
       {
-        "Version": "3.1011.0",
-        "VersionTag": "alpha.421",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.CatalogCsvImportModule_3.1011.0-alpha.421.zip",
+        "Version": "3.1012.0",
+        "VersionTag": "alpha.423",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.CatalogCsvImportModule_3.1012.0-alpha.423.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -3477,7 +3477,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1104.0",
+            "Version": "3.1110.0",
             "Optional": true
           },
           {

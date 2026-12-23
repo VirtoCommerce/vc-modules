@@ -9230,10 +9230,10 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1012.0",
+        "Version": "3.1013.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1112.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-mfa/releases/download/3.1012.0/VirtoCommerce.MFA_3.1012.0.zip",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-mfa/releases/download/3.1013.0/VirtoCommerce.MFA_3.1013.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -9243,7 +9243,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1104.0",
+            "Version": "3.1110.0",
             "Optional": true
           },
           {

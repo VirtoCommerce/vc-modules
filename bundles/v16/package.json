@@ -60,7 +60,7 @@
         },
         {
           "Id": "VirtoCommerce.Cart",
-          "Version": "3.1012.2"
+          "Version": "3.1012.3"
         },
         {
           "Id": "VirtoCommerce.Catalog",
@@ -156,7 +156,7 @@
         },
         {
           "Id": "VirtoCommerce.Orders",
-          "Version": "3.1018.4"
+          "Version": "3.1018.5"
         },
         {
           "Id": "VirtoCommerce.Pages",
@@ -228,15 +228,15 @@
         },
         {
           "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1026.3"
+          "Version": "3.1026.4"
         },
         {
           "Id": "VirtoCommerce.XCart",
-          "Version": "3.1039.3"
+          "Version": "3.1039.4"
         },
         {
           "Id": "VirtoCommerce.XCatalog",
-          "Version": "3.1023.0"
+          "Version": "3.1023.1"
         },
         {
           "Id": "VirtoCommerce.XCMS",

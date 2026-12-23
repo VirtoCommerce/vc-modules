@@ -2666,10 +2666,10 @@
     ],
     "Versions": [
       {
-        "Version": "3.1007.0",
+        "Version": "3.1008.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1107.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-bulk-actions/releases/download/3.1007.0/VirtoCommerce.BulkActionsModule_3.1007.0.zip",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-bulk-actions/releases/download/3.1008.0/VirtoCommerce.BulkActionsModule_3.1008.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -2679,7 +2679,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1104.0",
+            "Version": "3.1110.0",
             "Optional": true
           },
           {

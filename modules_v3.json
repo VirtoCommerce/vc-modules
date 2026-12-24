@@ -5684,10 +5684,10 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1006.0",
+        "Version": "3.1007.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1002.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-builder-io/releases/download/3.1006.0/VirtoCommerce.BuilderIO_3.1006.0.zip",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-builder-io/releases/download/3.1007.0/VirtoCommerce.BuilderIO_3.1007.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

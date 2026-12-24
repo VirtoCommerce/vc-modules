@@ -1,9 +1,9 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1076.34",
+  "PlatformVersion": "3.1076.35",
   "ThemeB2BVue": "https://github.com/VirtoCommerce/vc-frontend/releases/download/2.59.3/vc-frontend-2.59.3.zip",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1076.34",
+  "PlatformImageTag": "3.1076.35",
   "PlatformAssetUrl": "",
   "Sources": [
     {
@@ -204,7 +204,7 @@
         },
         {
           "Id": "VirtoCommerce.Store",
-          "Version": "3.1009.4"
+          "Version": "3.1009.5"
         },
         {
           "Id": "VirtoCommerce.Subscription",

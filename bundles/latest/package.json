@@ -5,7 +5,7 @@
   "PlatformImage": "ghcr.io/virtocommerce/platform",
   "PlatformImageTag": "3.1076.36",
   "PlatformAssetUrl": "",
-  "BundleVersion": "16.0.42",
+  "BundleVersion": "16.0.43",
   "Sources": [
     {
       "Name": "AzureBlob",

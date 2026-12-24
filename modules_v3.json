@@ -9341,10 +9341,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1110.0",
-        "VersionTag": "alpha.82",
-        "PlatformVersion": "3.1111.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AdminShell_3.1110.0-alpha.82.zip",
+        "Version": "3.1111.0",
+        "VersionTag": "alpha.84",
+        "PlatformVersion": "3.1123.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AdminShell_3.1111.0-alpha.84.zip",
         "Incompatibilities": null,
         "Dependencies": [],
         "ReleaseNotes": "First version."

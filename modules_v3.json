@@ -10030,6 +10030,15 @@
     "Versions": [
       {
         "Version": "3.1000.0",
+        "VersionTag": "",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-captcha/releases/download/3.1000.0/VirtoCommerce.Captcha_3.1000.0.zip",
+        "Incompatibilities": null,
+        "Dependencies": [],
+        "ReleaseNotes": "First version."
+      },
+      {
+        "Version": "3.1000.0",
         "VersionTag": "alpha.2",
         "PlatformVersion": "3.1113.0",
         "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Captcha_3.1000.0-alpha.2.zip",

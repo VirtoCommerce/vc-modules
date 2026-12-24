@@ -10009,5 +10009,34 @@
         "ReleaseNotes": "First version."
       }
     ]
+  },
+  {
+    "Id": "VirtoCommerce.Captcha",
+    "Title": "Virto Commerce Captcha",
+    "Description": "Virto Commerce Captcha",
+    "Authors": [
+      "VirtoCommerce"
+    ],
+    "Owners": [
+      "Virto Commerce"
+    ],
+    "LicenseUrl": null,
+    "ProjectUrl": "https://github.com/Virto Commerce/vc-module-captcha",
+    "IconUrl": "Modules/$(VirtoCommerce.Captcha)/Content/logo.png",
+    "RequireLicenseAcceptance": false,
+    "Copyright": "Copyright © 2026 Virto Commerce. All rights reserved",
+    "Tags": "extension module",
+    "Groups": null,
+    "Versions": [
+      {
+        "Version": "3.1000.0",
+        "VersionTag": "alpha.2",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Captcha_3.1000.0-alpha.2.zip",
+        "Incompatibilities": null,
+        "Dependencies": [],
+        "ReleaseNotes": "First version."
+      }
+    ]
   }
 ]

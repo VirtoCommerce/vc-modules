@@ -7787,10 +7787,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1004.0",
-        "VersionTag": "alpha.173",
-        "PlatformVersion": "3.1112.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.StateMachine_3.1004.0-alpha.173.zip",
+        "Version": "3.1005.0",
+        "VersionTag": "alpha.175",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.StateMachine_3.1005.0-alpha.175.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -7800,7 +7800,7 @@
           },
           {
             "Id": "VirtoCommerce.AdminShell",
-            "Version": "3.1094.0",
+            "Version": "3.1110.0",
             "Optional": true
           },
           {

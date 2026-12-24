@@ -1,9 +1,9 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1076.35",
+  "PlatformVersion": "3.1076.36",
   "ThemeB2BVue": "https://github.com/VirtoCommerce/vc-frontend/releases/download/2.59.3/vc-frontend-2.59.3.zip",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1076.35",
+  "PlatformImageTag": "3.1076.36",
   "PlatformAssetUrl": "",
   "BundleVersion": "16.0.41",
   "Sources": [
@@ -229,7 +229,7 @@
         },
         {
           "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1026.4"
+          "Version": "3.1026.5"
         },
         {
           "Id": "VirtoCommerce.XCart",

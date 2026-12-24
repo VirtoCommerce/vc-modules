@@ -8378,10 +8378,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1003.0",
-        "VersionTag": "alpha.31",
-        "PlatformVersion": "3.1096.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.SystemOperations_3.1003.0-alpha.31.zip",
+        "Version": "3.1004.0",
+        "VersionTag": "alpha.39",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.SystemOperations_3.1004.0-alpha.39.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

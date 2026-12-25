@@ -9957,8 +9957,8 @@
   },
   {
     "Id": "VirtoCommerce.SecurityPosture",
-    "Title": "Virto Commerce Security Posture",
-    "Description": "Virto Commerce Security Posture",
+    "Title": "Security Posture",
+    "Description": "Finds and fixes security misconfigurations in a Virto Commerce installation, with evidence for PCI DSS and security audits.",
     "Authors": [
       "Oleg Zhuk"
     ],
@@ -9966,11 +9966,11 @@
       "Virto Commerce"
     ],
     "LicenseUrl": null,
-    "ProjectUrl": "https://github.com/Virto Commerce/vc-module-security-posture",
-    "IconUrl": "Modules/$(VirtoCommerce.SecurityPosture)/Content/logo.png",
+    "ProjectUrl": "https://github.com/VirtoCommerce/vc-module-security-posture",
+    "IconUrl": "Modules/$(VirtoCommerce.SecurityPosture)/Content/logo.svg",
     "RequireLicenseAcceptance": false,
     "Copyright": "Copyright © 2026 Virto Commerce. All rights reserved",
-    "Tags": "extension module",
+    "Tags": "security compliance pci-dss mcp",
     "Groups": null,
     "Versions": [
       {
@@ -9983,12 +9983,33 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1000.0",
-        "VersionTag": "alpha.4",
+        "Version": "3.1100.0",
+        "VersionTag": "alpha.6",
         "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.SecurityPosture_3.1000.0-alpha.4.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.SecurityPosture_3.1100.0-alpha.6.zip",
         "Incompatibilities": null,
-        "Dependencies": [],
+        "Dependencies": [
+          {
+            "Id": "VirtoCommerce.Store",
+            "Version": "3.1015.0",
+            "Optional": true
+          },
+          {
+            "Id": "VirtoCommerce.MCP",
+            "Version": "3.1004.0",
+            "Optional": true
+          },
+          {
+            "Id": "VirtoCommerce.Notifications",
+            "Version": "3.1018.0",
+            "Optional": true
+          },
+          {
+            "Id": "VirtoCommerce.AdminShell",
+            "Version": "3.1103.0",
+            "Optional": true
+          }
+        ],
         "ReleaseNotes": "First version."
       }
     ]

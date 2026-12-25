@@ -9974,12 +9974,33 @@
     "Groups": null,
     "Versions": [
       {
-        "Version": "3.1000.0",
+        "Version": "3.1100.0",
         "VersionTag": "",
         "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-security-posture/releases/download/3.1000.0/VirtoCommerce.SecurityPosture_3.1000.0.zip",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-security-posture/releases/download/3.1100.0/VirtoCommerce.SecurityPosture_3.1100.0.zip",
         "Incompatibilities": null,
-        "Dependencies": [],
+        "Dependencies": [
+          {
+            "Id": "VirtoCommerce.Store",
+            "Version": "3.1015.0",
+            "Optional": true
+          },
+          {
+            "Id": "VirtoCommerce.MCP",
+            "Version": "3.1004.0",
+            "Optional": true
+          },
+          {
+            "Id": "VirtoCommerce.Notifications",
+            "Version": "3.1018.0",
+            "Optional": true
+          },
+          {
+            "Id": "VirtoCommerce.AdminShell",
+            "Version": "3.1103.0",
+            "Optional": true
+          }
+        ],
         "ReleaseNotes": "First version."
       },
       {

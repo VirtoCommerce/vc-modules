@@ -138,7 +138,8 @@ python src/bump_module_deps.py --check --waves 1-12 --ref origin/dev
    from it, not from memory.
 6. Write `v{N}/update_path.md`, the consumer procedure. Copy the previous `update-to-stable.ps1` and adapt it for the new
    bundle, then **dry-run it on a previous-stable tag** of a module (`git archive <tag> src`) before shipping.
-7. Add `"N"` to [`stable.json`](stable.json).
+7. Add `"N"` to [`stable.json`](stable.json). In [`lts.json`](lts.json), the LTS bundles, add `"N"` and take
+   out the oldest: it lists the last two bundles, and security fixes are released for every line it lists.
 8. **`python src/update_pbc.py --apply`**: brings `pbc/*.json` up to the bundle.
    - Modules outside the bundle move to their newest compatible release. They weren't rebuilt for this platform, so
      include them in the test.

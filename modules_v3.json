@@ -5277,9 +5277,9 @@
       },
       {
         "Version": "3.1011.0",
-        "VersionTag": "alpha.89",
+        "VersionTag": "alpha.90",
         "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AuditLog_3.1011.0-alpha.89.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AuditLog_3.1011.0-alpha.90.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -5304,7 +5304,7 @@
           },
           {
             "Id": "VirtoCommerce.BackgroundJobs",
-            "Version": "3.1052.0",
+            "Version": "3.1058.0",
             "Optional": true
           }
         ],

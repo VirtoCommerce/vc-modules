@@ -6341,10 +6341,10 @@
         "ReleaseNotes": "First version."
       },
       {
-        "Version": "3.1022.0",
-        "VersionTag": "alpha.166",
+        "Version": "3.1023.0",
+        "VersionTag": "alpha.168",
         "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.XOrder_3.1022.0-alpha.166.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.XOrder_3.1023.0-alpha.168.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

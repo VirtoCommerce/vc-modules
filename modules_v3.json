@@ -337,10 +337,10 @@
         "ReleaseNotes": "Third version."
       },
       {
-        "Version": "3.1060.0",
-        "VersionTag": "alpha.2610",
+        "Version": "3.1061.0",
+        "VersionTag": "alpha.2612",
         "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Catalog_3.1060.0-alpha.2610.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.Catalog_3.1061.0-alpha.2612.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {

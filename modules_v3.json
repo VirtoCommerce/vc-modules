@@ -9399,9 +9399,9 @@
       },
       {
         "Version": "3.1112.0",
-        "VersionTag": "alpha.87",
+        "VersionTag": "alpha.88",
         "PlatformVersion": "3.1123.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AdminShell_3.1112.0-alpha.87.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AdminShell_3.1112.0-alpha.88.zip",
         "Incompatibilities": null,
         "Dependencies": [],
         "ReleaseNotes": "First version."

@@ -9518,10 +9518,10 @@
         "ReleaseNotes": "First version. The AngularJS admin moved out of the platform into this module."
       },
       {
-        "Version": "3.1107.0",
-        "VersionTag": "alpha.41",
+        "Version": "3.1108.0",
+        "VersionTag": "alpha.43",
         "PlatformVersion": "3.1123.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AdminAngularJs_3.1107.0-alpha.41.zip",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.AdminAngularJs_3.1108.0-alpha.43.zip",
         "Incompatibilities": null,
         "Dependencies": [],
         "ReleaseNotes": "First version. The AngularJS admin moved out of the platform into this module."

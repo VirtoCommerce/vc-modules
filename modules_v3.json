@@ -6520,9 +6520,9 @@
       },
       {
         "Version": "3.1002.0",
-        "VersionTag": "alpha.45",
-        "PlatformVersion": "3.1002.0",
-        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.OpenIdConnectModule_3.1002.0-alpha.45.zip",
+        "VersionTag": "alpha.64",
+        "PlatformVersion": "3.1112.0",
+        "PackageUrl": "https://vc3prerelease.blob.core.windows.net/packages/VirtoCommerce.OpenIdConnectModule_3.1002.0-alpha.64.zip",
         "Incompatibilities": null,
         "Dependencies": [],
         "ReleaseNotes": "First version."

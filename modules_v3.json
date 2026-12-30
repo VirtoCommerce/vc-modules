@@ -4434,10 +4434,10 @@
     ],
     "Versions": [
       {
-        "Version": "3.1007.0",
+        "Version": "3.1008.0",
         "VersionTag": "",
-        "PlatformVersion": "3.1076.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-authorize-net/releases/download/3.1007.0/VirtoCommerce.AuthorizeNetPayment_3.1007.0.zip",
+        "PlatformVersion": "3.1113.0",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-authorize-net/releases/download/3.1008.0/VirtoCommerce.AuthorizeNetPayment_3.1008.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -4447,7 +4447,7 @@
           },
           {
             "Id": "VirtoCommerce.Payment",
-            "Version": "3.1010.0",
+            "Version": "3.1019.0",
             "Optional": false
           }
         ],

@@ -6291,10 +6291,10 @@
     ],
     "Versions": [
       {
-        "Version": "3.1023.0",
+        "Version": "3.1024.0",
         "VersionTag": "",
         "PlatformVersion": "3.1113.0",
-        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-x-order/releases/download/3.1023.0/VirtoCommerce.XOrder_3.1023.0.zip",
+        "PackageUrl": "https://github.com/VirtoCommerce/vc-module-x-order/releases/download/3.1024.0/VirtoCommerce.XOrder_3.1024.0.zip",
         "Incompatibilities": null,
         "Dependencies": [
           {
@@ -6314,7 +6314,7 @@
           },
           {
             "Id": "VirtoCommerce.Payment",
-            "Version": "3.1010.0",
+            "Version": "3.1019.0",
             "Optional": false
           },
           {
